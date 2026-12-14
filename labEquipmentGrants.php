@@ -41,7 +41,7 @@ class labEquipmentGrants extends frontControllerApplication
 				'authentication' => true,
 			),
 			'undecided' => array (
-				'description' => 'Undecided',
+				'description' => 'Undecided submissions',
 				'url' => 'undecided/',
 				'tab' => 'Undecided submissions',
 				'icon' => 'application_cascade',
