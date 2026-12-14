@@ -255,7 +255,7 @@ class labEquipmentGrants extends frontControllerApplication
 		# Prepare data
 		$placeholders = array ();
 		foreach ($submission as $field => $value) {
-			$placeholders['{' . $field . '}'] = (strlen ($value) ? $value : '-');
+			$placeholders['{' . $field . '}'] = (strlen ($value ?? '') ? $value : '-');
 		}
 		
 		# Substitute values
