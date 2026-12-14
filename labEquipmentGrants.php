@@ -455,10 +455,10 @@ class labEquipmentGrants extends frontControllerApplication
 		if ($includeInternalFields) {
 			$html .= '
 				<tr>
-					<td colspan="2">{_heading2}</td>
+					<td colspan="2">{status_heading2}</td>
 				</tr>
 				<tr>
-					<td colspan="2">{_heading3}</td>
+					<td colspan="2">{status_heading3}</td>
 				</tr>
 				<tr>
 					<td class="title">ID:&nbsp;*</td>
