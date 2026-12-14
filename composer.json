@@ -5,9 +5,9 @@
     "license": "GPL-3.0-only",
     "minimum-stability": "stable",
     "require": {
-        "libpurecontent/frontcontrollerapplication": "^1.14",
-        "libpurecontent/sinenomine": "^1.1",
-        "libpurecontent/ultimateform": "^1.31"
+        "libpurecontent/frontcontrollerapplication": "^1.21",
+        "libpurecontent/sinenomine": "^1.5",
+        "libpurecontent/ultimateform": "^1.34"
     },
     "autoload": {
         "files": ["labEquipmentGrants.php"]
